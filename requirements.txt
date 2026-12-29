@@ -1,0 +1,10 @@
+streamlit
+requests
+beautifulsoup4
+markdownify
+openai
+numpy
+faiss-cpu
+networkx
+python-dotenv
+pyvis
